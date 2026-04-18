@@ -1,0 +1,2662 @@
+/*=====================================
+        Color Variable's
+=====================================*/
+
+/*=====================================
+        Font Size Variable's
+=====================================*/
+
+/*=====================================
+        Line Height Variable's
+=====================================*/
+
+/*=====================================
+        Box Shadow Variable's
+=====================================*/
+
+/*=====================================
+        Font Family Variable's
+=====================================*/
+
+/*====================================
+        Overlay Start Here
+====================================*/
+
+.overlay-main .offcanvas-start .offcanvas-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #CFCFCF;
+}
+
+.overlay-main .offcanvas-start .logo {
+  height: 48px;
+  width: 260px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.overlay-main .offcanvas-start .close-icon-otr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #E9E9E9;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.overlay-main .offcanvas-start .close-icon-otr:hover {
+  background-color: #FFFFFF;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.overlay-main .offcanvas-start .close-icon-otr .close-icon {
+  width: 20px;
+  height: 20px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.overlay-main .offcanvas-start .offcanvas-body {
+  padding: 20px 0;
+}
+
+.overlay-main .offcanvas-start .offcanvas-body::-webkit-scrollbar {
+  width: 4px;
+}
+
+.overlay-main .offcanvas-start .offcanvas-body::-webkit-scrollbar-track {
+  background: #FAF0F4;
+}
+
+.overlay-main .offcanvas-start .offcanvas-body::-webkit-scrollbar-thumb {
+  background: #B10342;
+}
+
+.overlay-main .offcanvas-start .DashboardSidebar-a {
+  display: flex;
+  align-items: center;
+  padding: 12px 24px;
+  color: #43425D;
+  background-color: transparent;
+  border-left: 5px solid transparent;
+  transition: 0.3s;
+}
+
+.overlay-main .offcanvas-start .DashboardSidebar-a:hover {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.overlay-main .offcanvas-start .DashboardSidebar-a .icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+}
+
+.overlay-main .offcanvas-start .accordion-item {
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.overlay-main .offcanvas-start .accordion-button {
+  display: flex;
+  align-items: center;
+  padding: 12px 24px;
+  color: #43425D;
+  background-color: transparent;
+  border-left: 5px solid transparent;
+  box-shadow: none;
+  border-radius: 0;
+  transition: 0.3s;
+}
+
+.overlay-main .offcanvas-start .accordion-button:hover {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.overlay-main .offcanvas-start .accordion-button::after {
+  width: 24px;
+  height: 24px;
+  background-image: url(/assets/img/arrow-drop.svg);
+  background-size: contain;
+  background-position: center;
+}
+
+.overlay-main .offcanvas-start .accordion-button .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+}
+
+.overlay-main .offcanvas-start .accordion-button:not(.collapsed) {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.overlay-main .offcanvas-start .accordion-body {
+  padding: 12px 0 12px 44px;
+}
+
+.overlay-main .offcanvas-start .DashboardSidebar-drop-a {
+  padding: 8px 16px;
+  color: #43425D;
+  background-color: transparent;
+  border-left: 5px solid transparent;
+  transition: 0.3s;
+}
+
+.overlay-main .offcanvas-start .DashboardSidebar-drop-a:hover {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+/*====================================
+        Overlay End Here
+====================================*/
+
+/*====================================
+        Dashboard Start Here
+====================================*/
+
+.Dashboard-main .DashboardHeader-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.15);
+  padding: 12px 20px;
+}
+
+.Dashboard-main .DashboardHeader-main .logo-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.Dashboard-main .DashboardHeader-main .logo {
+  height: 48px;
+  width: 260px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+@media (max-width: 575px) {
+  .Dashboard-main .DashboardHeader-main .logo {
+    height: 48px;
+    width: 48px;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: left;
+       object-position: left;
+  }
+}
+
+.Dashboard-main .DashboardHeader-main .menu-icon-otr {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #E9E9E9;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .DashboardHeader-main .menu-icon-otr {
+    display: flex;
+  }
+}
+
+.Dashboard-main .DashboardHeader-main .menu-icon-otr:hover {
+  background-color: #FFFFFF;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.Dashboard-main .DashboardHeader-main .menu-icon-otr .menu-icon {
+  width: 20px;
+  height: 20px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Dashboard-main .DashboardHeader-main .DashboardHeader-profile-otr {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 16px;
+  transition: 0.3;
+}
+
+.Dashboard-main .DashboardHeader-main .DashboardHeader-profile-otr:hover .profile-drop-otr {
+  opacity: 1;
+  visibility: visible;
+  top: 30px;
+  z-index: 10;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-content {
+  border-left: 1px solid #CFCFCF;
+  padding-left: 20px;
+  cursor: pointer;
+}
+
+.Dashboard-main .DashboardHeader-main .admin-text,
+.Dashboard-main .DashboardHeader-main .admingmail-text {
+  color: #43425D;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-img-otr {
+  cursor: pointer;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-img {
+  width: 40px;
+  height: 40px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-drop-otr {
+  position: absolute;
+  right: 0;
+  top: 120px;
+  opacity: 0;
+  padding-top: 30px;
+  visibility: hidden;
+  z-index: -1;
+  transition: 0.3s;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-drop-ul {
+  background-color: #FFFFFF;
+  width: 170px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.Dashboard-main .DashboardHeader-main .profile-drop-a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #43425D;
+  gap: 12px;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-drop-a:hover {
+  color: #B10342;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-drop-a:hover .icon-hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+.Dashboard-main .DashboardHeader-main .profile-drop-a:hover .icon-default {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.Dashboard-main .DashboardHeader-main .icon {
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  transition: 0.3s;
+}
+
+.Dashboard-main .DashboardHeader-main .icon-default {
+  transition: 0.3s;
+  opacity: 1;
+  visibility: visible;
+}
+
+.Dashboard-main .DashboardHeader-main .icon-hover {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+}
+
+.Dashboard-main .Dashboard-wrapper {
+  display: flex;
+}
+
+.Dashboard-main .DashboardSidebar-main {
+  max-width: 300px;
+  width: 100%;
+  background-color: #FFFFFF;
+  height: calc(100vh - 72px);
+  box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.15);
+  padding: 20px 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .DashboardSidebar-main {
+    display: none;
+  }
+}
+
+.Dashboard-main .DashboardSidebar-main::-webkit-scrollbar {
+  width: 2px;
+}
+
+.Dashboard-main .DashboardSidebar-main::-webkit-scrollbar-track {
+  background: #FAF0F4;
+}
+
+.Dashboard-main .DashboardSidebar-main::-webkit-scrollbar-thumb {
+  background: #B10342;
+}
+
+.Dashboard-main .DashboardSidebar-main .DashboardSidebar-a {
+  display: flex;
+  align-items: center;
+  padding: 12px 24px;
+  color: #43425D;
+  background-color: transparent;
+  border-left: 5px solid transparent;
+  transition: 0.3s;
+}
+
+.Dashboard-main .DashboardSidebar-main .DashboardSidebar-a:hover {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.Dashboard-main .DashboardSidebar-main .DashboardSidebar-a .icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-item {
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-button {
+  display: flex;
+  align-items: center;
+  padding: 12px 24px;
+  color: #43425D;
+  background-color: transparent;
+  border-left: 5px solid transparent;
+  box-shadow: none;
+  border-radius: 0;
+  transition: 0.3s;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-button:hover {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-button::after {
+  width: 24px;
+  height: 24px;
+  background-image: url(/assets/img/arrow-drop.svg);
+  background-size: contain;
+  background-position: center;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-button .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-button:not(.collapsed) {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.Dashboard-main .DashboardSidebar-main .accordion-body {
+  padding: 12px 0 12px 44px;
+}
+
+.Dashboard-main .DashboardSidebar-main .DashboardSidebar-drop-a {
+  padding: 8px 16px;
+  color: #43425D;
+  background-color: transparent;
+  border-left: 5px solid transparent;
+  transition: 0.3s;
+}
+
+.Dashboard-main .DashboardSidebar-main .DashboardSidebar-drop-a:hover {
+  background-color: #FAF0F4;
+  border-left: 5px solid #B10342;
+}
+
+.Dashboard-main .Dashboard-main-screen {
+  background-color: #FFFFFF;
+  margin-top: 20px;
+  padding-top: 0 !important;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .Dashboard-main-screen {
+    margin: 20px auto 0 auto !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-main-screen {
+    margin: 15px auto 0 auto !important;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .nav-tabs {
+  border-bottom: 1px solid #CFCFCF;
+  padding: 6px 6px 1px 6px;
+  gap: 0;
+}
+
+.Dashboard-main .Dashboard-main-screen .nav-tabs .nav-link {
+  border: 1px solid #FBFBFC;
+  border-bottom: 3px solid #FBFBFC;
+  border-radius: 4px 4px 0 0;
+  background-color: transparent;
+  color: #43425D;
+  padding: 9px 35px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-main-screen .nav-tabs .nav-link {
+    padding: 10px 20px;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .nav-tabs .active {
+  border: 1px solid #FBFBFC;
+  border-bottom: 3px solid #B10342;
+  background-color: #FAF0F4;
+  font-weight: 600;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content {
+  padding: 60px;
+  height: calc(100vh - 145px);
+  overflow: auto;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content::-webkit-scrollbar-track {
+  background: #FAF0F4;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content::-webkit-scrollbar-thumb {
+  background: #B10342;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content {
+    padding: 20px;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-custom {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .row-custom {
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .col-otr {
+  width: 30%;
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .col-otr {
+    width: 46%;
+  }
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .col-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .col-inr {
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .speed-text {
+  color: #a5a5a5;
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .speed-heading {
+  color: #43425D;
+  font-weight: 600;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .speed-percent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #FF4141;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .speed-percent-icon {
+  width: 16px;
+  height: 16px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-right: 8px;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .packpiece-text {
+  color: #3CC480;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom {
+    gap: 20px;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .col-chart-otr {
+  width: 48%;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .col-chart-otr {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .col-chart-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .col-chart-inr {
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .heading-select-otr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .box-heading {
+  color: #43425D;
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .form-select {
+  width: 150px;
+  background-color: #FFFFFF;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .form-select {
+    width: 130px;
+  }
+}
+
+.Dashboard-main .Dashboard-main-screen .tab-content .row-chat-custom .chart-img {
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+/*====================================
+        Dashboard End Here
+====================================*/
+
+/*====================================
+        Signin Start Here
+====================================*/
+
+.Form-screen-main {
+  width: 100%;
+  height: 100vh;
+  padding: 60px;
+}
+
+@media (max-width: 575px) {
+  .Form-screen-main {
+    padding: 20px;
+  }
+}
+
+.Form-screen-main .Form-row-custom {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 120px);
+  background-color: #FFFFFF;
+  border: 1px solid #CFCFCF;
+}
+
+@media (max-width: 575px) {
+  .Form-screen-main .Form-row-custom {
+    height: calc(100vh - 40px);
+  }
+}
+
+.Form-screen-main .Form-img-otr {
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 991px) {
+  .Form-screen-main .Form-img-otr {
+    display: none;
+  }
+}
+
+.Form-screen-main .Form-img-otr .Form-img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.Form-screen-main .form-otr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  height: 100%;
+  padding: 30px 100px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.Form-screen-main .form-otr::-webkit-scrollbar {
+  width: 2px;
+}
+
+.Form-screen-main .form-otr::-webkit-scrollbar-thumb {
+  background: #B10342;
+}
+
+@media (max-width: 1370px) {
+  .Form-screen-main .form-otr {
+    padding: 30px;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 991px) {
+  .Form-screen-main .form-otr {
+    width: 100%;
+  }
+}
+
+.Form-screen-main .form-main {
+  width: 100%;
+  padding: 48px 72px;
+  background-color: #FFFFFF;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.15);
+  margin: 0;
+}
+
+@media (max-width: 575px) {
+  .Form-screen-main .form-main {
+    padding: 0;
+    background-color: transparent;
+    box-shadow: none;
+  }
+}
+
+.Form-screen-main .form-main .logo-otr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.Form-screen-main .form-main .logo-icon {
+  width: 52px;
+  height: 52px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Form-screen-main .form-main .action-otr {
+  display: flex;
+  margin: 24px 0 16px 0;
+  width: 100%;
+}
+
+.Form-screen-main .form-main .login-btn {
+  width: 100%;
+}
+
+.Form-screen-main .form-main .forgetpassword-text {
+  width: 100%;
+  color: #43425D;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.Form-screen-main .form-main .forgetpassword-text:hover {
+  color: #B10342;
+}
+
+.Form-screen-main .signin-form-main .signin-heading {
+  color: #000000;
+  margin: 36px 0 12px 0;
+}
+
+.Form-screen-main .signin-form-main .input-otr {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+/*====================================
+        Signin End Here
+====================================*/
+
+/*====================================
+        Signin Start Here
+====================================*/
+
+.Form-screen-main .ForgetPassword-form-main .ForgetPassword-heading {
+  color: #000000;
+  margin: 36px 0 8px 0;
+}
+
+.Form-screen-main .ForgetPassword-form-main .ForgetPassword-desc {
+  color: #43425D;
+  margin-bottom: 16px;
+}
+
+.Form-screen-main .ForgetPassword-form-main .input-otr {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.Form-screen-main .ForgetPassword-form-main .Rememberpassword-text {
+  color: #43425D;
+  width: 100%;
+  text-align: center;
+}
+
+.Form-screen-main .ForgetPassword-form-main .text-inr {
+  display: inline;
+  color: #43425D;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+
+.Form-screen-main .ForgetPassword-form-main .text-inr:hover {
+  color: #B10342;
+}
+
+/*====================================
+        Signin End Here
+====================================*/
+
+/*====================================
+        Signin Start Here
+====================================*/
+
+.Form-screen-main .login-form-main .login-heading {
+  color: #000000;
+  margin: 36px 0 12px 0;
+}
+
+.Form-screen-main .login-form-main .input-otr {
+  position: relative;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.Form-screen-main .login-form-main .input-otr .eye-icon {
+  font-size: 24px;
+  position: absolute;
+  right: 20px;
+  bottom: 12px;
+}
+
+/*====================================
+        Signin End Here
+====================================*/
+
+/*====================================
+        Signin Start Here
+====================================*/
+
+.Form-screen-main .resetpassword-form-main .resetpassword-heading {
+  color: #000000;
+  margin: 36px 0 12px 0;
+}
+
+.Form-screen-main .resetpassword-form-main .input-otr {
+  position: relative;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.Form-screen-main .resetpassword-form-main .input-otr .eye-icon {
+  font-size: 24px;
+  position: absolute;
+  right: 20px;
+  bottom: 14px;
+}
+
+/*====================================
+        Signin End Here
+====================================*/
+
+/*====================================
+    hourly-production Start Here
+====================================*/
+
+.Dashboard-main .Dashboard-screen {
+  width: calc(100% - 324px);
+  margin-left: auto;
+  margin-right: 0;
+  padding-top: 20px;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .Dashboard-screen {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+}
+
+.Dashboard-main .Dashboard-screen .screen-heading {
+  color: #B10342;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-wrapper,
+.Dashboard-main .Dashboard-screen .DashboardForm-wrapper {
+  background-color: #FFFFFF;
+  padding: 20px;
+  height: calc(100vh - 142px);
+  width: 100%;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+  overflow: auto;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-wrapper::-webkit-scrollbar,
+.Dashboard-main .Dashboard-screen .DashboardForm-wrapper::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-wrapper::-webkit-scrollbar-track,
+.Dashboard-main .Dashboard-screen .DashboardForm-wrapper::-webkit-scrollbar-track {
+  background: #FAF0F4;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-wrapper::-webkit-scrollbar-thumb,
+.Dashboard-main .Dashboard-screen .DashboardForm-wrapper::-webkit-scrollbar-thumb {
+  background: #B10342;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-wrapper-inr {
+  min-width: 1080px;
+  width: 100%;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-search-action {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-search-action .search-otr {
+  position: relative;
+  width: 400px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-search-action .search-input {
+  padding-left: 50px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-search-action .search-icon {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-search-action .action {
+  display: flex;
+  cursor: pointer;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main {
+  width: 100%;
+  border: 1px solid #CFCFCF;
+  border-radius: 16px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main thead {
+  background-color: #FAF0F4;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main th,
+.Dashboard-main .Dashboard-screen .DashboardTable-main td {
+  border-left: 1px solid #CFCFCF;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(2),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(3),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(5),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(8),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(9),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:last-child,
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(2),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(3),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(5),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(8),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(9),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:last-child {
+  width: 120px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(4),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(6),
+.Dashboard-main .Dashboard-screen .DashboardTable-main th:nth-child(7),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(4),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(6),
+.Dashboard-main .Dashboard-screen .DashboardTable-main td:nth-child(7) {
+  width: 150px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main .head-text-otr,
+.Dashboard-main .Dashboard-screen .DashboardTable-main .body-text-otr {
+  padding: 12px 16px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main .head-text,
+.Dashboard-main .Dashboard-screen .DashboardTable-main .body-text,
+.Dashboard-main .Dashboard-screen .DashboardTable-main .body-text2 {
+  color: #43425D;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main tbody tr {
+  border-bottom: 1px solid #CFCFCF;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main tbody .body-text-otr1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main tbody .body-icon-otr {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main tbody .body-icon-otr .icon-otr {
+  cursor: pointer;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-main tbody .body-icon-otr .icon {
+  width: 20px;
+  height: 20px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .pagiation-text {
+  color: #a5a5a5;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .pagiation-text span {
+  color: #B10342;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item span {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-radius: 0;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .page-link-icon {
+  background-color: #FAF0F4;
+  border: 1px solid #FAF0F4;
+  transition: 0.3s;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .page-link-icon:hover {
+  background-color: #B10342;
+  border: 1px solid #B10342;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .page-link-icon:hover .arrow-prev-white,
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .page-link-icon:hover .arrow-next-white {
+  opacity: 1;
+  visibility: visible;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .page-link-prev {
+  border-radius: 4px 0 0 4px;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .page-link-next {
+  border-radius: 0 4px 4px 0;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .arrow {
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .arrow-prev-white,
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .arrow-next-white {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .arrow-next-white {
+  transform: translate(-50%, -50%) rotate(180deg);
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-item .arrow-next {
+  transform: rotate(180deg);
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .active .page-link {
+  background-color: #B10342;
+  color: #FFFFFF;
+  border: 1px solid #B10342;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-link {
+  border: 1px solid #CFCFCF;
+  padding: 8px 16px;
+  margin: 0;
+  color: #a5a5a5;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-link:focus {
+  box-shadow: none;
+}
+
+.Dashboard-main .Dashboard-screen .DashboardTable-pagination-main .page-link:hover {
+  background-color: #B10342;
+  color: #FFFFFF;
+  border: 1px solid #B10342;
+}
+
+/*====================================
+    hourly-production End Here
+====================================*/
+
+/*====================================
+        Brand Start Here
+====================================*/
+
+.Dashboard-main .Dashboard-screen .modal-main .modal-content {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .modal-header {
+  padding: 16px 24px;
+  border: none;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .modal-heading {
+  color: #43425D;
+  font-weight: 600;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .close-icon-otr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+  cursor: pointer;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .close-icon {
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .modal-body {
+  padding: 8px 24px;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .input-otr:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .modal-footer {
+  padding: 16px 24px;
+  border: none;
+}
+
+.Dashboard-main .Dashboard-screen .modal-main .action-otr {
+  width: 100%;
+  margin: 0;
+}
+
+.Dashboard-main .master-brand-screen .DashboardTable-main th,
+.Dashboard-main .master-brand-screen .DashboardTable-main td {
+  border-left: 1px solid #CFCFCF;
+}
+
+.Dashboard-main .master-brand-screen .DashboardTable-main th:nth-child(1),
+.Dashboard-main .master-brand-screen .DashboardTable-main th:last-child,
+.Dashboard-main .master-brand-screen .DashboardTable-main td:nth-child(1),
+.Dashboard-main .master-brand-screen .DashboardTable-main td:last-child {
+  text-align: center;
+  width: 180px;
+}
+
+.Dashboard-main .master-brand-screen .DashboardTable-main th:last-child .body-icon-otr,
+.Dashboard-main .master-brand-screen .DashboardTable-main td:last-child .body-icon-otr {
+  justify-content: center;
+}
+
+.Dashboard-main .master-brand-screen .DashboardTable-main th:nth-child(1) .body-text-otr,
+.Dashboard-main .master-brand-screen .DashboardTable-main td:nth-child(1) .body-text-otr {
+  display: block;
+}
+
+.Dashboard-main .master-brand-screen .DashboardTable-main th:nth-child(2),
+.Dashboard-main .master-brand-screen .DashboardTable-main td:nth-child(2) {
+  width: auto;
+}
+
+.Dashboard-main .master-brand-screen .modal2 .modal-header {
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .master-brand-screen .modal2 .modal-heading {
+  display: flex;
+}
+
+.Dashboard-main .master-brand-screen .modal2 .modal-heading .heading-icon {
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-right: 12px;
+  margin-top: 2px;
+}
+
+.Dashboard-main .master-brand-screen .modal2 .modal-body {
+  padding: 24px 24px 34px 24px;
+}
+
+.Dashboard-main .master-brand-screen .modal2 .modal-text {
+  text-align: center;
+  color: #43425D;
+  margin-bottom: 34px;
+}
+
+.Dashboard-main .master-brand-screen .modal2 .action-otr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/*====================================
+        Brand End Here
+====================================*/
+
+/*====================================
+        Brand Start Here
+====================================*/
+
+.Dashboard-main .master-family-screen .DashboardTable-main th:nth-child(1),
+.Dashboard-main .master-family-screen .DashboardTable-main th:nth-child(2),
+.Dashboard-main .master-family-screen .DashboardTable-main th:last-child,
+.Dashboard-main .master-family-screen .DashboardTable-main td:nth-child(1),
+.Dashboard-main .master-family-screen .DashboardTable-main td:nth-child(2),
+.Dashboard-main .master-family-screen .DashboardTable-main td:last-child {
+  text-align: center;
+  width: 180px;
+}
+
+.Dashboard-main .master-family-screen .DashboardTable-main th:last-child .body-icon-otr,
+.Dashboard-main .master-family-screen .DashboardTable-main td:last-child .body-icon-otr {
+  justify-content: center;
+}
+
+.Dashboard-main .master-family-screen .DashboardTable-main th:nth-child(1) .body-text-otr,
+.Dashboard-main .master-family-screen .DashboardTable-main td:nth-child(1) .body-text-otr {
+  display: block;
+}
+
+.Dashboard-main .master-family-screen .DashboardTable-main th:nth-child(3),
+.Dashboard-main .master-family-screen .DashboardTable-main td:nth-child(3) {
+  width: auto;
+}
+
+/*====================================
+        Brand End Here
+====================================*/
+
+/*====================================
+        Brand Start Here
+====================================*/
+
+.Dashboard-main .master-product-screen .DashboardTable-main th,
+.Dashboard-main .master-product-screen .DashboardTable-main td {
+  width: 100px !important;
+}
+
+.Dashboard-main .master-product-screen .DashboardTable-main th:first-child,
+.Dashboard-main .master-product-screen .DashboardTable-main td:first-child {
+  width: 80px !important;
+}
+
+.Dashboard-main .master-product-screen .DashboardTable-main .head-text {
+  -webkit-line-clamp: 2;
+  text-align: center;
+}
+
+.Dashboard-main .master-product-screen .modal-dialog {
+  width: 992px;
+  max-width: 992px;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .master-product-screen .modal-dialog {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+}
+
+.Dashboard-main .master-product-screen .modal-dialog .modal-body .input-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .master-product-screen .modal-dialog .modal-body .input-main:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .master-product-screen .modal-dialog .modal-body .input-main .input-otr {
+  margin-bottom: 0 !important;
+}
+
+.Dashboard-main .master-product-screen .modal-dialog .modal-body .input-otr {
+  width: 31%;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .master-product-screen .modal-dialog .modal-body .input-otr {
+    width: 48%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .master-product-screen .modal-dialog .modal-body .input-otr {
+    width: 100%;
+  }
+}
+
+/*====================================
+        Brand End Here
+====================================*/
+
+/*====================================
+        Brand Start Here
+====================================*/
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:nth-child(1),
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:nth-child(1) {
+  width: 120px;
+}
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:nth-child(2),
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:nth-child(2) {
+  width: 200px;
+}
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:nth-child(3),
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:nth-child(3) {
+  width: auto;
+}
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:nth-child(4),
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:nth-child(4) {
+  width: 200px;
+}
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:nth-child(5),
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:nth-child(5) {
+  width: 150px;
+}
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:nth-child(6),
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:nth-child(6) {
+  width: 150px;
+}
+
+.Dashboard-main .master-lehr-screen .DashboardTable-main th:last-child,
+.Dashboard-main .master-lehr-screen .DashboardTable-main td:last-child {
+  width: 120px;
+}
+
+/*====================================
+        Brand End Here
+====================================*/
+
+/*====================================
+        Down Time Start Here
+====================================*/
+
+.Dashboard-main .down-time-form-screen .DashboardForm-input-otr {
+  padding: 24px;
+  border: 1px solid #CFCFCF;
+  border-radius: 8px;
+}
+
+.Dashboard-main .down-time-form-screen .input-main {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.Dashboard-main .down-time-form-screen .input-main:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .down-time-form-screen .input-main .input-otr {
+  width: 25%;
+}
+
+.Dashboard-main .down-time-form-screen .input-main2 {
+  width: 78.7%;
+}
+
+.Dashboard-main .down-time-form-screen .input-main2 .input-otr {
+  width: 100%;
+}
+
+.Dashboard-main .down-time-form-screen .input-main2 .textarea {
+  height: 100px;
+}
+
+.Dashboard-main .down-time-form-screen .DashboardForm-action-otr {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+/*====================================
+        Down Time End Here
+====================================*/
+
+/*====================================
+        Down Time Start Here
+====================================*/
+
+.Dashboard-main .Dashboard-user-profile .profile-info {
+  margin-bottom: 24px;
+}
+
+.Dashboard-main .Dashboard-user-profile .heading-form {
+  color: #B10342;
+  margin-bottom: 16px;
+}
+
+/*====================================
+        Down Time End Here
+====================================*/
+
+/*====================================
+        Brand Start Here
+====================================*/
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:nth-child(1),
+.Dashboard-main .user-managment-screen .DashboardTable-main td:nth-child(1) {
+  width: 220px;
+}
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:nth-child(2),
+.Dashboard-main .user-managment-screen .DashboardTable-main td:nth-child(2) {
+  width: 220px;
+}
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:nth-child(3),
+.Dashboard-main .user-managment-screen .DashboardTable-main td:nth-child(3) {
+  width: 220;
+}
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:nth-child(4),
+.Dashboard-main .user-managment-screen .DashboardTable-main td:nth-child(4) {
+  width: 250px;
+}
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:nth-child(5),
+.Dashboard-main .user-managment-screen .DashboardTable-main td:nth-child(5) {
+  width: auto;
+}
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:nth-child(6),
+.Dashboard-main .user-managment-screen .DashboardTable-main td:nth-child(6) {
+  width: 150px;
+}
+
+.Dashboard-main .user-managment-screen .DashboardTable-main th:last-child,
+.Dashboard-main .user-managment-screen .DashboardTable-main td:last-child {
+  width: 120px;
+}
+
+/*====================================
+        Brand End Here
+====================================*/
+
+/*====================================
+        Brand Start Here
+====================================*/
+
+.Dashboard-main .report-screen .DashboardTable-wrapper-inr {
+  min-width: 100%;
+}
+
+.Dashboard-main .report-screen .report-row-custom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Dashboard-main .report-screen .col-box-otr {
+  display: flex;
+  align-items: center;
+  width: 23%;
+  padding: 30px;
+  gap: 20px;
+  background-color: #E9E9E9;
+  border-radius: 4px;
+  border: 1px solid #CFCFCF;
+  cursor: pointer;
+}
+
+@media (max-width: 1370px) {
+  .Dashboard-main .report-screen .col-box-otr {
+    width: 31%;
+  }
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .report-screen .col-box-otr {
+    width: 48%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .report-screen .col-box-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .report-screen .box-icon-otr .box-icon {
+  width: 40px;
+  height: 40px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.Dashboard-main .report-screen .box-text {
+  color: #43425D;
+  font-weight: 600;
+}
+
+.Dashboard-main .report-screen .modal-dialog {
+  width: 992px;
+  max-width: 992px;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .report-screen .modal-dialog {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+}
+
+.Dashboard-main .report-screen .modal-dialog .modal-body .input-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .report-screen .modal-dialog .modal-body .input-main:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .report-screen .modal-dialog .modal-body .input-main .input-otr {
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .report-screen .modal-dialog .modal-body .input-main .input-otr:nth-child(3) {
+    display: none;
+  }
+}
+
+.Dashboard-main .report-screen .modal-dialog .modal-body .input-otr {
+  width: 31%;
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .report-screen .modal-dialog .modal-body .input-otr {
+    width: 48%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .report-screen .modal-dialog .modal-body .input-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .report-screen .modal-dialog .modal-body .checks-otr {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/*====================================
+        Brand End Here
+====================================*/
+
+/*====================================
+        Down Time Start Here
+====================================*/
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-input-otr {
+  padding: 24px;
+  border: 1px solid #CFCFCF;
+  border-radius: 8px;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-input-otr:not(:last-child) {
+  margin-bottom: 24px;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main .input-otr {
+  position: relative;
+  width: 23%;
+}
+
+@media (max-width: 1199px) {
+  .Dashboard-main .production-transfer-form-screen .input-main .input-otr {
+    width: 30%;
+  }
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .production-transfer-form-screen .input-main .input-otr {
+    width: 47%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .production-transfer-form-screen .input-main .input-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main .input-otr .search-input {
+  padding-right: 50px;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main .input-otr .search-icon {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  right: 20px;
+  top: 70%;
+  transform: translateY(-50%);
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main2 {
+  width: 78.7%;
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .production-transfer-form-screen .input-main2 {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main2 .input-otr {
+  width: 100%;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-main2 .textarea {
+  height: 100px;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-item {
+  border-radius: 8px;
+  border: 1px solid #CFCFCF;
+  background-color: transparent;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-item:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-button {
+  border-radius: 0;
+  border: none;
+  background-color: #E9E9E9;
+  color: #43425D;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-button span {
+  font-weight: 600;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-button:focus {
+  box-shadow: none;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-button::after {
+  background-image: url("/assets/img/arrow-drop.svg");
+  background-size: contain;
+  width: 24px;
+  height: 24px;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-button:not(.collapsed) {
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body {
+    padding: 10px;
+  }
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 10px 10px 10px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .input-box {
+    gap: 4px;
+  }
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .multiply-icon,
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .equal-icon {
+  width: 16px;
+  height: 16px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .multiply-icon,
+  .Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .equal-icon {
+    width: 12px;
+    height: 12px;
+    margin-bottom: 15px;
+  }
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .input {
+  width: 70px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .production-transfer-form-screen .DashboardForm-accordian .accordion-body .input {
+    width: 60px;
+  }
+}
+
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr .input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 10px 10px 10px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr .multiply-icon,
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr .equal-icon {
+  width: 16px;
+  height: 16px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr .input {
+  width: 100px;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr .last-input-otr {
+  width: auto;
+}
+
+.Dashboard-main .production-transfer-form-screen .input-boxes-otr .last-input-otr .input {
+  width: 100%;
+}
+
+.Dashboard-main .production-transfer-form-screen .DashboardForm-action-otr {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+/*====================================
+        Down Time End Here
+====================================*/
+
+/*====================================
+        Down Time Start Here
+====================================*/
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-screen {
+    width: calc(100% - 30px);
+  }
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .Dashboard-screen .DashboardTable-wrapper,
+  .Dashboard-main .Dashboard-screen .DashboardForm-wrapper {
+    padding: 15px;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-input-otr {
+  padding: 24px;
+  border: 1px solid #CFCFCF;
+  border-radius: 8px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-input-otr:not(:last-child) {
+  margin-bottom: 24px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-main:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-main .input-otr {
+  position: relative;
+  width: 23%;
+}
+
+@media (max-width: 1199px) {
+  .Dashboard-main .hourly-production-form-screen .input-main .input-otr {
+    width: 30%;
+  }
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .hourly-production-form-screen .input-main .input-otr {
+    width: 47%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .hourly-production-form-screen .input-main .input-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .input-main .input-otr .search-input {
+  padding-right: 50px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-main .input-otr .search-icon {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  right: 20px;
+  top: 70%;
+  transform: translateY(-50%);
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-item {
+  border-radius: 8px;
+  border: 1px solid #CFCFCF;
+  background-color: transparent;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-item:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-button {
+  border-radius: 0;
+  border: none;
+  background-color: #E9E9E9;
+  color: #43425D;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-button span {
+  font-weight: 600;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-button:focus {
+  box-shadow: none;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-button::after {
+  background-image: url("/assets/img/arrow-drop.svg");
+  background-size: contain;
+  width: 24px;
+  height: 24px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-button:not(.collapsed) {
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body {
+  padding: 20px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body {
+    padding: 10px;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-boxes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 10px 10px 10px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-box {
+    gap: 4px;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .multiply-icon,
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .equal-icon {
+  width: 16px;
+  height: 16px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .multiply-icon,
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .equal-icon {
+    width: 12px;
+    height: 12px;
+    margin-bottom: 15px;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input {
+  width: 80px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input {
+    width: 60px;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input-otr {
+  position: relative;
+  width: 23%;
+}
+
+@media (max-width: 1199px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input-otr {
+    width: 30%;
+  }
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input-otr {
+    width: 47%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input {
+  width: 100%;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input-check-otr {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .input-check-otr .input-label {
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-accordian .accordion-body .input-main .checks-otr {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr .input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 10px 10px 10px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr .multiply-icon,
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr .equal-icon {
+  width: 16px;
+  height: 16px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr .input {
+  width: 100px;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr .last-input-otr {
+  width: auto;
+}
+
+.Dashboard-main .hourly-production-form-screen .input-boxes-otr .last-input-otr .input {
+  width: 100%;
+}
+
+.Dashboard-main .hourly-production-form-screen .DashboardForm-action-otr {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+/*====================================
+        Down Time End Here
+====================================*/
+
+/*====================================
+        Down Time Start Here
+====================================*/
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-input-otr {
+  padding: 24px;
+  border: 1px solid #CFCFCF;
+  border-radius: 8px;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-input-otr:not(:last-child) {
+  margin-bottom: 24px;
+}
+
+.Dashboard-main .defect-analysis-form-screen .input-main {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.Dashboard-main .defect-analysis-form-screen .input-main:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.Dashboard-main .defect-analysis-form-screen .input-main .input-otr {
+  position: relative;
+  width: 23%;
+}
+
+@media (max-width: 1199px) {
+  .Dashboard-main .defect-analysis-form-screen .input-main .input-otr {
+    width: 30%;
+  }
+}
+
+@media (max-width: 991px) {
+  .Dashboard-main .defect-analysis-form-screen .input-main .input-otr {
+    width: 47%;
+  }
+}
+
+@media (max-width: 767px) {
+  .Dashboard-main .defect-analysis-form-screen .input-main .input-otr {
+    width: 100%;
+  }
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-item {
+  border-radius: 8px;
+  border: 1px solid #CFCFCF;
+  background-color: transparent;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-item:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-button {
+  border-radius: 0;
+  border: none;
+  background-color: #E9E9E9;
+  color: #43425D;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-button span {
+  font-weight: 600;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-button:focus {
+  box-shadow: none;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-button::after {
+  background-image: url("/assets/img/arrow-drop.svg");
+  background-size: contain;
+  width: 24px;
+  height: 24px;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-button:not(.collapsed) {
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body {
+  display: flex;
+  padding: 20px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body {
+    padding: 10px;
+  }
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 10px 24px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-box:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 575px) {
+  .Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-box {
+    gap: 16px;
+    padding: 10px;
+  }
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-otr:nth-child(1) {
+  width: 130px;
+}
+
+@media (max-width: 575px) {
+  .Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-otr:nth-child(1) {
+    width: 110px;
+  }
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-otr:nth-child(1) .input {
+  width: 100%;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input {
+  width: 80px;
+}
+
+@media (max-width: 420px) {
+  .Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input {
+    width: 60px;
+  }
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .total-text {
+  text-align: center;
+  color: #43425D;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-box2 .input-otr:nth-child(1) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-accordian .accordion-body .input-box2 .input-otr .input {
+  background-color: transparent;
+}
+
+.Dashboard-main .defect-analysis-form-screen .DashboardForm-action-otr {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+/*====================================
+        Down Time End Here
+====================================*/
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #F5F7F9;
+}
+
+ul,
+li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  display: block;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0px;
+  padding: 0px;
+}
+
+@media (max-width: 767px) {
+  h1 br,
+  h2 br,
+  h3 br,
+  h4 br,
+  h5 br,
+  h6 br,
+  p br {
+    display: none;
+  }
+}
+
+.heading-h3 {
+  font-size: 22px;
+  line-height: 30px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-MB {
+  font-size: 18px;
+  line-height: 30px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-MM {
+  font-size: 18px;
+  line-height: 30px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-M {
+  font-size: 18px;
+  line-height: 30px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-SB {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-SM {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-S {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-XSB {
+  font-size: 14px;
+  line-height: 24px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-XSM {
+  font-size: 14px;
+  line-height: 24px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.heading-XS {
+  font-size: 14px;
+  line-height: 24px;
+  font-family: "AvenirLTStd-Book";
+}
+
+.input-otr {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-label {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  color: #43425D;
+}
+
+.input-label span {
+  color: #B10342;
+}
+
+.input {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 6px 20px;
+  border: 1px solid #CFCFCF;
+  color: #43425D;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.input:focus {
+  border: 1px solid #43425D;
+  outline: none;
+}
+
+.input::-moz-placeholder {
+  color: #a5a5a5;
+}
+
+.input:-ms-input-placeholder {
+  color: #a5a5a5;
+}
+
+.input::placeholder {
+  color: #a5a5a5;
+}
+
+.input2 {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 12px 20px;
+  border: 1px solid #CFCFCF;
+  color: #43425D;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.input2:focus {
+  border: 1px solid #43425D;
+  outline: none;
+}
+
+.input2::-moz-placeholder {
+  color: #a5a5a5;
+}
+
+.input2:-ms-input-placeholder {
+  color: #a5a5a5;
+}
+
+.input2::placeholder {
+  color: #a5a5a5;
+}
+
+.primary-btn {
+  text-align: center;
+  font-size: 18px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 12px 40px;
+  background-color: #B10342;
+  border: 1px solid #B10342;
+  color: #FFFFFF;
+  border-radius: 4px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  color: #FFFFFF;
+  background-color: #43425D;
+  border: 1px solid #43425D;
+}
+
+.primary-btn-small {
+  text-align: center;
+  font-size: 18px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 6px 40px;
+  background-color: #B10342;
+  border: 1px solid #B10342;
+  color: #FFFFFF;
+  border-radius: 4px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.primary-btn-small:hover {
+  color: #FFFFFF;
+  background-color: #43425D;
+  border: 1px solid #43425D;
+}
+
+.border-btn {
+  text-align: center;
+  font-size: 18px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 12px 40px;
+  background-color: transparent;
+  border: 1px solid #43425D;
+  color: #43425D;
+  border-radius: 4px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.border-btn:hover {
+  color: #FFFFFF;
+  background-color: #43425D;
+  border: 1px solid transparent;
+}
+
+.border-btn-small {
+  text-align: center;
+  font-size: 18px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 6px 40px;
+  background-color: transparent;
+  border: 1px solid #43425D;
+  color: #43425D;
+  border-radius: 4px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.border-btn-small:hover {
+  color: #FFFFFF;
+  background-color: #43425D;
+  border: 1px solid transparent;
+}
+
+.form-select {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  padding: 6px 20px;
+  border: 1px solid #CFCFCF;
+  color: #43425D;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.form-select:focus {
+  box-shadow: none;
+}
+
+.form-check-box .form-check-input {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.form-check-box .form-check-input:focus {
+  box-shadow: none;
+}
+
+.form-check-box .form-check-input:checked {
+  background-color: #FFFFFF;
+}
+
+.form-check-box .form-check-input:checked[type=radio] {
+  background-image: url("/assets/img/check-box.svg");
+  background-size: contain;
+  background-position: center;
+  box-shadow: none;
+  border: none;
+}
+
+.form-check-box .form-check-label {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  color: #43425D;
+}
+
+.form-check-circle .form-check-input {
+  width: 16px;
+  height: 16px;
+  border-radius: 100%;
+}
+
+.form-check-circle .form-check-input:focus {
+  box-shadow: none;
+}
+
+.form-check-circle .form-check-input:checked {
+  background-color: #FFFFFF;
+}
+
+.form-check-circle .form-check-input:checked[type=radio] {
+  background-image: url("/assets/img/check-circle.svg");
+  background-size: contain;
+  background-position: center;
+  box-shadow: none;
+  border: none;
+}
+
+.form-check-circle .form-check-label {
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "AvenirLTStd-Book";
+  color: #43425D;
+}
+
+
+/*# sourceMappingURL=app.css.map*/

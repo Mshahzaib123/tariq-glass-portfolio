@@ -1,0 +1,826 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/libs/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+
+    <!--==================================
+            Overlay Start Here
+    ===================================-->
+
+    <div class="overlay-main">
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <a href="./" class="logo-otr">
+                    <img class="logo" src="assets/img/brand-logo.png" alt="logo">
+                </a>
+                <div class="close-icon-otr" data-bs-dismiss="offcanvas" aria-label="Close">
+                    <img class="close-icon" src="assets/img/close-icon.svg" alt="icon">
+                </div>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="DashboardSidebar-ul">
+                    <li class="DashboardSidebar-li">
+                        <a href="./" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon1.svg" alt="icon">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./hourly-production.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Hourly Production
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./down-time.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Down Time
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./defect-analysis.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Defect Analysis
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./production-transfer.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Production Transfer
+                        </a>
+                    </li>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button heading-S collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <img class="icon" src="assets/img/sidebar-icon3.svg" alt="icon">
+                                    Master Data
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul class="DashboardSidebar-drop-ul">
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-brand.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Brand
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-category.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Category
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-family.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Family
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-type.html" class="DashboardSidebar-drop-a heading-S">
+                                                Type
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-product.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Product
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-lehr.html" class="DashboardSidebar-drop-a heading-S">
+                                                Lehr
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-defects.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Defects
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <li class="DashboardSidebar-li">
+                        <a href="./reports.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon4.svg" alt="icon">
+                            Reports
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./user-managment.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon5.svg" alt="icon">
+                            User Management
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!--==================================
+            Overlay End Here
+    ===================================-->
+
+    <!--==================================
+            Brand Start Here
+    ===================================-->
+
+    <div class="Dashboard-main">
+        <div class="DashboardHeader-main">
+            <div class="logo-main">
+                <div class="menu-icon-otr" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample"
+                    aria-controls="offcanvasExample">
+                    <img class="menu-icon" src="assets/img/menu-icon.svg" alt="icon">
+                </div>
+                <a href="./" class="logo-otr">
+                    <img class="logo" src="assets/img/brand-logo.png" alt="logo">
+                </a>
+            </div>
+            <div class="DashboardHeader-profile-otr">
+                <div class="profile-content">
+                    <p class="admin-text heading-XS">
+                        Admin
+                    </p>
+                    <a href="" class="admingmail-text heading-XS">
+                        admin@gmail.com
+                    </a>
+                </div>
+                <div class="profile-img-otr">
+                    <img class="profile-img" src="assets/img/profile-img1.png" alt="img">
+                </div>
+                <div class="profile-drop-otr">
+                    <ul class="profile-drop-ul">
+                        <li class="profile-drop-li">
+                            <a href="./user-profile.html" class="profile-drop-a heading-S">
+                                <img class="icon icon-default" src="assets/img/user-icon.svg" alt="icon">
+                                <img class="icon icon-hover" src="assets/img/user-icon-primary.svg" alt="icon">
+                                User Profile
+                            </a>
+                        </li>
+                        <li class="profile-drop-li">
+                            <a href="" class="profile-drop-a heading-S">
+                                <img class="icon icon-default" src="assets/img/setting-icon.svg" alt="icon">
+                                <img class="icon icon-hover" src="assets/img/setting-icon-primary.svg" alt="icon">
+                                Logout
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="Dashboard-wrapper">
+            <div class="DashboardSidebar-main">
+                <ul class="DashboardSidebar-ul">
+                    <li class="DashboardSidebar-li">
+                        <a href="./" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon1.svg" alt="icon">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./hourly-production.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Hourly Production
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./down-time.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Down Time
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./defect-analysis.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Defect Analysis
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./production-transfer.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Production Transfer
+                        </a>
+                    </li>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button heading-S collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <img class="icon" src="assets/img/sidebar-icon3.svg" alt="icon">
+                                    Master Data
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul class="DashboardSidebar-drop-ul">
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-brand.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Brand
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-category.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Category
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-family.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Family
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-type.html" class="DashboardSidebar-drop-a heading-S">
+                                                Type
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-product.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Product
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-lehr.html" class="DashboardSidebar-drop-a heading-S">
+                                                Lehr
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-defects.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Defects
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <li class="DashboardSidebar-li">
+                        <a href="./reports.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon4.svg" alt="icon">
+                            Reports
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./user-managment.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon5.svg" alt="icon">
+                            User Management
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="Dashboard-screen user-managment-screen">
+                <h3 class="screen-heading heading-h3">
+                    User Management
+                </h3>
+                <div class="DashboardTable-wrapper">
+                    <div class="DashboardTable-wrapper-inr">
+                        <div class="DashboardTable-search-action">
+                            <div class="search-otr">
+                                <input class="input search-input" type="search" name="search" placeholder="Search">
+                                <img class="search-icon" src="assets/img/search-icon.svg" alt="icon">
+                            </div>
+                            <div class="action">
+                                <a href="" class="primary-btn-small" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal">
+                                    Add New User
+                                </a>
+                            </div>
+                        </div>
+                        <table class="DashboardTable-main">
+                            <thead>
+                                <th scope="col">
+                                    <div class="head-text-otr">
+                                        <p class="heading-XSB head-text" title="User Name">
+                                            User Name
+                                        </p>
+                                    </div>
+                                </th>
+                                <th scope="col">
+                                    <div class="head-text-otr">
+                                        <p class="heading-XSB head-text" title="Role">
+                                            Role
+                                        </p>
+                                    </div>
+                                </th>
+                                <th scope="col">
+                                    <div class="head-text-otr">
+                                        <p class="heading-XSB head-text" title="Designation">
+                                            Designation
+                                        </p>
+                                    </div>
+                                </th>
+                                <th scope="col">
+                                    <div class="head-text-otr">
+                                        <p class="heading-XSB head-text" title="Contact Number">
+                                            Contact Number
+                                        </p>
+                                    </div>
+                                </th>
+                                <th scope="col">
+                                    <div class="head-text-otr">
+                                        <p class="heading-XSB head-text" title="Email">
+                                            Email
+                                        </p>
+                                    </div>
+                                </th>
+                                <th scope="col">
+                                    <div class="head-text-otr">
+                                        <p class="heading-XSB head-text" title="Action">
+                                            Action
+                                        </p>
+                                    </div>
+                                </th>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-text-otr1">
+                                            <p class="heading-XS body-text" title="Ali Ahmed">
+                                                Ali Ahmed
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Admin">
+                                                Admin
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="Manager">
+                                                Manager
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="+(92) 000 0000000">
+                                                +(92) 000 0000000
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr">
+                                            <p class="heading-XS body-text" title="admin@gmail.com">
+                                                admin@gmail.com
+                                            </p>
+                                        </div>
+                                    </td>
+                                    <td scope="col">
+                                        <div class="body-text-otr body-icon-otr">
+                                            <div class="icon-otr">
+                                                <img class="icon edit-icon" src="assets/img/edit-icon.svg" alt="icon">
+                                            </div>
+                                            <div class="icon-otr">
+                                                <img class="icon trash-icon" src="assets/img/trash-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="DashboardTable-pagination-main">
+                            <p class="pagiation-text heading-S">
+                                Displaying
+                                <span>10</span>
+                                out of 60
+                            </p>
+                            <div class="pagination-otr">
+                                <nav aria-label="...">
+                                    <ul class="pagination">
+                                        <li class="page-item disabled">
+                                            <span class="page-link page-link-prev page-link-icon">
+                                                <img class="arrow arrow-prev"
+                                                    src="assets/img/pagination-arrow-primary.svg" alt="icon">
+                                                <img class="arrow arrow-prev-white"
+                                                    src="assets/img/pagination-arrow-white.svg" alt="icon">
+                                            </span>
+                                        </li>
+                                        <li class="page-item">
+                                            <a class="page-link heading-XSB" href="#">1</a>
+                                        </li>
+                                        <li class="page-item active" aria-current="page">
+                                            <span class="page-link heading-XSB">2</span>
+                                        </li>
+                                        <li class="page-item">
+                                            <a class="page-link heading-XSB" href="#">3</a>
+                                        </li>
+                                        <li class="page-item">
+                                            <a class="page-link heading-XSB" href="#">4</a>
+                                        </li>
+                                        <li class="page-item">
+                                            <a class="page-link heading-XSB" href="#">5</a>
+                                        </li>
+                                        <li class="page-item">
+                                            <a class="page-link heading-XSB" href="#">6</a>
+                                        </li>
+                                        <li class="page-item">
+                                            <a class="page-link page-link-next page-link-icon" href="#">
+                                                <img class="arrow arrow-next"
+                                                    src="assets/img/pagination-arrow-primary.svg" alt="icon">
+                                                <img class="arrow arrow-next-white"
+                                                    src="assets/img/pagination-arrow-white.svg" alt="icon">
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                        <div class="modal-main">
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-centered">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <p class="modal-heading heading-MB">
+                                                Add New User
+                                            </p>
+                                            <div class="close-icon-otr" data-bs-dismiss="modal" aria-label="Close">
+                                                <img class="close-icon" src="assets/img/close-icon.svg" alt="icon">
+                                            </div>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="input-otr">
+                                                <label for="" class="input-label">Name
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input user-input" type="text" name="text"
+                                                    placeholder="Enter">
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="" class="input-label">User Role
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <select class="form-select input" aria-label="Default select example">
+                                                    <option selected>select</option>
+                                                    <option value="1">One</option>
+                                                    <option value="2">Two</option>
+                                                    <option value="3">Three</option>
+                                                </select>
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="" class="input-label">Designation
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input user-input" type="text" name="text"
+                                                    placeholder="Enter">
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Contact Number
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input user-input" type="number" name="number"
+                                                    placeholder="Enter">
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="Email" class="input-label">Email
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input user-input" type="Email" name="Email"
+                                                    placeholder="Enter">
+                                            </div>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <div class="action-otr">
+                                                <a href="" class="primary-btn-small add-btn">Add</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--==================================
+            Brand End Here
+    ===================================-->
+
+
+
+    <script src="assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

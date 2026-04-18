@@ -1,0 +1,1204 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/libs/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+
+
+    <!--==================================
+            Overlay Start Here
+    ===================================-->
+
+    <div class="overlay-main">
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <a href="./" class="logo-otr">
+                    <img class="logo" src="assets/img/brand-logo.png" alt="logo">
+                </a>
+                <div class="close-icon-otr" data-bs-dismiss="offcanvas" aria-label="Close">
+                    <img class="close-icon" src="assets/img/close-icon.svg" alt="icon">
+                </div>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="DashboardSidebar-ul">
+                    <li class="DashboardSidebar-li">
+                        <a href="./" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon1.svg" alt="icon">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./hourly-production.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Hourly Production
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./down-time.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Down Time
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./defect-analysis.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Defect Analysis
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./production-transfer.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Production Transfer
+                        </a>
+                    </li>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button heading-S collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <img class="icon" src="assets/img/sidebar-icon3.svg" alt="icon">
+                                    Master Data
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul class="DashboardSidebar-drop-ul">
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-brand.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Brand
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-category.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Category
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-family.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Family
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-type.html" class="DashboardSidebar-drop-a heading-S">
+                                                Type
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-product.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Product
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-lehr.html" class="DashboardSidebar-drop-a heading-S">
+                                                Lehr
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-defects.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Defects
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <li class="DashboardSidebar-li">
+                        <a href="./reports.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon4.svg" alt="icon">
+                            Reports
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./user-managment.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon5.svg" alt="icon">
+                            User Management
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!--==================================
+            Overlay End Here
+    ===================================-->
+
+    <!--==================================
+            Down Time Start Here
+    ===================================-->
+
+    <div class="Dashboard-main">
+        <div class="DashboardHeader-main">
+            <div class="logo-main">
+                <div class="menu-icon-otr" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample"
+                    aria-controls="offcanvasExample">
+                    <img class="menu-icon" src="assets/img/menu-icon.svg" alt="icon">
+                </div>
+                <a href="./" class="logo-otr">
+                    <img class="logo" src="assets/img/brand-logo.png" alt="logo">
+                </a>
+            </div>
+            <div class="DashboardHeader-profile-otr">
+                <div class="profile-content">
+                    <p class="admin-text heading-XS">
+                        Admin
+                    </p>
+                    <a href="" class="admingmail-text heading-XS">
+                        admin@gmail.com
+                    </a>
+                </div>
+                <div class="profile-img-otr">
+                    <img class="profile-img" src="assets/img/profile-img1.png" alt="img">
+                </div>
+                <div class="profile-drop-otr">
+                    <ul class="profile-drop-ul">
+                        <li class="profile-drop-li">
+                            <a href="./user-profile.html" class="profile-drop-a heading-S">
+                                <img class="icon icon-default" src="assets/img/user-icon.svg" alt="icon">
+                                <img class="icon icon-hover" src="assets/img/user-icon-primary.svg" alt="icon">
+                                User Profile
+                            </a>
+                        </li>
+                        <li class="profile-drop-li">
+                            <a href="" class="profile-drop-a heading-S">
+                                <img class="icon icon-default" src="assets/img/setting-icon.svg" alt="icon">
+                                <img class="icon icon-hover" src="assets/img/setting-icon-primary.svg" alt="icon">
+                                Logout
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="Dashboard-wrapper">
+            <div class="DashboardSidebar-main">
+                <ul class="DashboardSidebar-ul">
+                    <li class="DashboardSidebar-li">
+                        <a href="./" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon1.svg" alt="icon">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./hourly-production.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Hourly Production
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./down-time.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Down Time
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./defect-analysis.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Defect Analysis
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./production-transfer.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Production Transfer
+                        </a>
+                    </li>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button heading-S collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <img class="icon" src="assets/img/sidebar-icon3.svg" alt="icon">
+                                    Master Data
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul class="DashboardSidebar-drop-ul">
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-brand.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Brand
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-category.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Category
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-family.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Family
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-type.html" class="DashboardSidebar-drop-a heading-S">
+                                                Type
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-product.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Product
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-lehr.html" class="DashboardSidebar-drop-a heading-S">
+                                                Lehr
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-defects.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Defects
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <li class="DashboardSidebar-li">
+                        <a href="./reports.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon4.svg" alt="icon">
+                            Reports
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./user-managment.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon5.svg" alt="icon">
+                            User Management
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="Dashboard-screen hourly-production-form-screen">
+                <h3 class="screen-heading heading-h3">
+                    Hourly Production
+                </h3>
+                <div class="DashboardForm-wrapper">
+                    <form class="DashboardForm-otr">
+                        <div class="DashboardForm-input-otr">
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="date" class="input-label">Date & Time
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="date" name="date"
+                                        placeholder="106-07-2022  10:00 AM">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="" class="input-label">Shift
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <select class="form-select input" aria-label="Default select example">
+                                        <option selected>Morning</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                                <div class="input-otr">
+                                    <label for="" class="input-label">LEHR
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <select class="form-select input" aria-label="Default select example">
+                                        <option selected>MDP_2.1</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                                <div class="input-otr">
+                                    <label for="num" class="input-label">Mechine Speed
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="num" name="num" placeholder="2">
+                                </div>
+                            </div>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="" class="input-label">QCO / user-icon
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="text" name="text"
+                                        placeholder="Shahid">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="" class="input-label">F.Officer
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <select class="form-select input" aria-label="Default select example">
+                                        <option selected>Waleed</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                                <div class="input-otr">
+                                    <label for="" class="input-label">Operator
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <select class="form-select input" aria-label="Default select example">
+                                        <option selected>Waleed</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                                <div class="input-otr">
+                                    <label for="" class="input-label">Theoretical Pieces
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="text" name="text"
+                                        placeholder="120">
+                                </div>
+                            </div>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="search" class="input-label">Category
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input search-input user-input" type="search" name="search"
+                                        placeholder="Plain">
+                                    <img class="search-icon" src="assets/img/search-icon.svg" alt="icon">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="search" class="input-label">Family
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input search-input user-input" type="search" name="search"
+                                        placeholder="Glass Jar">
+                                    <img class="search-icon" src="assets/img/search-icon.svg" alt="icon">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="search" class="input-label">Type
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input search-input user-input" type="search" name="search"
+                                        placeholder="Large Jar">
+                                    <img class="search-icon" src="assets/img/search-icon.svg" alt="icon">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">Actual Weight (g)
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input user-input" type="number" name="number" placeholder="21">
+                                </div>
+                            </div>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="text" class="input-label">SFG Order Number
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="text" name="text"
+                                        placeholder="Abc123">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion DashboardForm-accordian" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingTwo">
+                                    <button class="accordion-button collapsed heading-S" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                        aria-controls="collapseTwo">
+                                        <span>Product Name:</span> AIR TIGHT GLASS JAR LARGE
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="input-main">
+                                            <div class="input-otr">
+                                                <label for="" class="input-label">Brand
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <select class="form-select input" aria-label="Default select example">
+                                                    <option selected>Nova</option>
+                                                    <option value="1">One</option>
+                                                    <option value="2">Two</option>
+                                                    <option value="3">Three</option>
+                                                </select>
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Variant No
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input date-input user-input" type="number" name="number"
+                                                    placeholder="10">
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Variant Molds
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input date-input user-input" type="number" name="number"
+                                                    placeholder="15">
+                                            </div>
+                                            <div class="input-otr input-check-otr">
+                                                <div class="input-inr">
+                                                    <label for="" class="input-label">Packing Status
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <div class="checks-otr">
+                                                        <div class="form-check form-check-box">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault1">
+                                                            <label class="form-check-label" for="flexRadioDefault1">
+                                                                LNP
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check form-check-box">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault2">
+                                                            <label class="form-check-label" for="flexRadioDefault2">
+                                                                LSP
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="input-inr">
+                                                    <label for="" class="input-label">Stock Held
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <div class="checks-otr">
+                                                        <div class="form-check form-check-circle">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault3">
+                                                            <label class="form-check-label" for="flexRadioDefault3">
+                                                                Yes
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check form-check-circle">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault4">
+                                                            <label class="form-check-label" for="flexRadioDefault4">
+                                                                No
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-boxes">
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="4">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Inner
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x Inner
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="1">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">M.CTns
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x M.CTns
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="12">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="24">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PLTs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="3">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x PLTs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="2">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="6">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Sub Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="36">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button collapsed heading-S" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                                        aria-controls="collapseThree">
+                                        <span>Product Name:</span> AIR TIGHT GLASS JAR LARGE
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="input-main">
+                                            <div class="input-otr">
+                                                <label for="" class="input-label">Brand
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <select class="form-select input" aria-label="Default select example">
+                                                    <option selected>Nova</option>
+                                                    <option value="1">One</option>
+                                                    <option value="2">Two</option>
+                                                    <option value="3">Three</option>
+                                                </select>
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Variant No
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input date-input user-input" type="number" name="number"
+                                                    placeholder="10">
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Variant Molds
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input date-input user-input" type="number" name="number"
+                                                    placeholder="15">
+                                            </div>
+                                            <div class="input-otr input-check-otr">
+                                                <div class="input-inr">
+                                                    <label for="" class="input-label">Packing Status
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <div class="checks-otr">
+                                                        <div class="form-check form-check-box">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault1">
+                                                            <label class="form-check-label" for="flexRadioDefault1">
+                                                                LNP
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check form-check-box">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault2">
+                                                            <label class="form-check-label" for="flexRadioDefault2">
+                                                                LSP
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="input-inr">
+                                                    <label for="" class="input-label">Stock Held
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <div class="checks-otr">
+                                                        <div class="form-check form-check-circle">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault3">
+                                                            <label class="form-check-label" for="flexRadioDefault3">
+                                                                Yes
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check form-check-circle">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault4">
+                                                            <label class="form-check-label" for="flexRadioDefault4">
+                                                                No
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-boxes">
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="4">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Inner
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x Inner
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="1">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">M.CTns
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x M.CTns
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="12">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="24">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PLTs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="3">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x PLTs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="2">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="6">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Sub Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="36">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingFour">
+                                    <button class="accordion-button collapsed heading-S" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false"
+                                        aria-controls="collapseFour">
+                                        <span>Product Name:</span> AIR TIGHT GLASS JAR LARGE
+                                    </button>
+                                </h2>
+                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div class="input-main">
+                                            <div class="input-otr">
+                                                <label for="" class="input-label">Brand
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <select class="form-select input" aria-label="Default select example">
+                                                    <option selected>Nova</option>
+                                                    <option value="1">One</option>
+                                                    <option value="2">Two</option>
+                                                    <option value="3">Three</option>
+                                                </select>
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Variant No
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input date-input user-input" type="number" name="number"
+                                                    placeholder="10">
+                                            </div>
+                                            <div class="input-otr">
+                                                <label for="number" class="input-label">Variant Molds
+                                                    <span class="label-star">
+                                                        *
+                                                    </span>
+                                                </label>
+                                                <input class="input date-input user-input" type="number" name="number"
+                                                    placeholder="15">
+                                            </div>
+                                            <div class="input-otr input-check-otr">
+                                                <div class="input-inr">
+                                                    <label for="" class="input-label">Packing Status
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <div class="checks-otr">
+                                                        <div class="form-check form-check-box">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault1">
+                                                            <label class="form-check-label" for="flexRadioDefault1">
+                                                                LNP
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check form-check-box">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault2">
+                                                            <label class="form-check-label" for="flexRadioDefault2">
+                                                                LSP
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="input-inr">
+                                                    <label for="" class="input-label">Stock Held
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <div class="checks-otr">
+                                                        <div class="form-check form-check-circle">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault3">
+                                                            <label class="form-check-label" for="flexRadioDefault3">
+                                                                Yes
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check form-check-circle">
+                                                            <input class="form-check-input" type="radio"
+                                                                name="flexRadioDefault" id="flexRadioDefault4">
+                                                            <label class="form-check-label" for="flexRadioDefault4">
+                                                                No
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="input-boxes">
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="4">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Inner
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x Inner
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="1">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">M.CTns
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="2">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x M.CTns
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="12">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="24">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PLTs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="3">
+                                                </div>
+                                                <img class="multiply-icon" src="assets/img/close-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">PCs x PLTs
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input center-input" type="number" name="number"
+                                                        placeholder="2">
+                                                </div>
+                                                <img class="equal-icon" src="assets/img/equal-icon.svg" alt="icon">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="6">
+                                                </div>
+                                            </div>
+                                            <div class="input-box">
+                                                <div class="input-otr">
+                                                    <label for="number" class="input-label">Sub Total
+                                                        <span class="label-star">
+                                                            *
+                                                        </span>
+                                                    </label>
+                                                    <input class="input date-input user-input" type="number"
+                                                        name="number" placeholder="36">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="input-boxes-otr">
+                            <div class="input-box">
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">PCs
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="4">
+                                </div>
+                            </div>
+                            <div class="input-box">
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">Inner
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="2">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">PCs Inner
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="2">
+                                </div>
+                            </div>
+                            <div class="input-box">
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">M.CTns
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="12">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">PCs x M.CTns
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="24">
+                                </div>
+                            </div>
+                            <div class="input-box">
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">PLTs
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="3">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">PCs x PLTs
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number"
+                                        placeholder="6">
+                                </div>
+                            </div>
+                            <div class="input-otr last-input-otr">
+                                <label for="number" class="input-label">Total PCs
+                                    <span class="label-star">
+                                        *
+                                    </span>
+                                </label>
+                                <input class="input date-input user-input" type="number" name="number"
+                                    placeholder="108">
+                            </div>
+                        </div>
+                        <div class="input-main">
+                            <div class="input-otr">
+                                <label for="text" class="input-label">Effeciency(%)
+                                    <span class="label-star">
+                                        *
+                                    </span>
+                                </label>
+                                <input class="input date-input user-input" type="text" name="text" placeholder="90">
+                            </div>
+                            <div class="input-otr">
+                                <label for="text" class="input-label">Lehr Time
+                                    <span class="label-star">
+                                        *
+                                    </span>
+                                </label>
+                                <input class="input date-input user-input" type="text" name="text" placeholder="60">
+                            </div>
+                        </div>
+                        <div class="DashboardForm-action-otr">
+                            <input class="primary-btn-small save-btn" type="submit" name="submit" value="Save">
+                            <input class="border-btn-small save-btn" type="submit" name="submit" value="Cancel">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--==================================
+            Down Time End Here
+    ===================================-->
+
+
+
+    <script src="assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

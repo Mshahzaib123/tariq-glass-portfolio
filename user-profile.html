@@ -1,0 +1,403 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/libs/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body>
+
+    <!--==================================
+            Overlay Start Here
+    ===================================-->
+
+    <div class="overlay-main">
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <a href="./" class="logo-otr">
+                    <img class="logo" src="assets/img/brand-logo.png" alt="logo">
+                </a>
+                <div class="close-icon-otr" data-bs-dismiss="offcanvas" aria-label="Close">
+                    <img class="close-icon" src="assets/img/close-icon.svg" alt="icon">
+                </div>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="DashboardSidebar-ul">
+                    <li class="DashboardSidebar-li">
+                        <a href="./" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon1.svg" alt="icon">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./hourly-production.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Hourly Production
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./down-time.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Down Time
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./defect-analysis.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Defect Analysis
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./production-transfer.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Production Transfer
+                        </a>
+                    </li>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button heading-S collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <img class="icon" src="assets/img/sidebar-icon3.svg" alt="icon">
+                                    Master Data
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul class="DashboardSidebar-drop-ul">
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-brand.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Brand
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-category.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Category
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-family.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Family
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-type.html" class="DashboardSidebar-drop-a heading-S">
+                                                Type
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-product.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Product
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-lehr.html" class="DashboardSidebar-drop-a heading-S">
+                                                Lehr
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-defects.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Defects
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <li class="DashboardSidebar-li">
+                        <a href="./reports.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon4.svg" alt="icon">
+                            Reports
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./user-managment.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon5.svg" alt="icon">
+                            User Management
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!--==================================
+            Overlay End Here
+    ===================================-->
+
+    <!--==================================
+            Down Time Start Here
+    ===================================-->
+
+    <div class="Dashboard-main">
+        <div class="DashboardHeader-main">
+            <div class="logo-main">
+                <div class="menu-icon-otr" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample"
+                    aria-controls="offcanvasExample">
+                    <img class="menu-icon" src="assets/img/menu-icon.svg" alt="icon">
+                </div>
+                <a href="./" class="logo-otr">
+                    <img class="logo" src="assets/img/brand-logo.png" alt="logo">
+                </a>
+            </div>
+            <div class="DashboardHeader-profile-otr">
+                <div class="profile-content">
+                    <p class="admin-text heading-XS">
+                        Admin
+                    </p>
+                    <a href="" class="admingmail-text heading-XS">
+                        admin@gmail.com
+                    </a>
+                </div>
+                <div class="profile-img-otr">
+                    <img class="profile-img" src="assets/img/profile-img1.png" alt="img">
+                </div>
+                <div class="profile-drop-otr">
+                    <ul class="profile-drop-ul">
+                        <li class="profile-drop-li">
+                            <a href="./user-profile.html" class="profile-drop-a heading-S">
+                                <img class="icon icon-default" src="assets/img/user-icon.svg" alt="icon">
+                                <img class="icon icon-hover" src="assets/img/user-icon-primary.svg" alt="icon">
+                                User Profile
+                            </a>
+                        </li>
+                        <li class="profile-drop-li">
+                            <a href="" class="profile-drop-a heading-S">
+                                <img class="icon icon-default" src="assets/img/setting-icon.svg" alt="icon">
+                                <img class="icon icon-hover" src="assets/img/setting-icon-primary.svg" alt="icon">
+                                Logout
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="Dashboard-wrapper">
+            <div class="DashboardSidebar-main">
+                <ul class="DashboardSidebar-ul">
+                    <li class="DashboardSidebar-li">
+                        <a href="./" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon1.svg" alt="icon">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./hourly-production.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Hourly Production
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./down-time.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Down Time
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./defect-analysis.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Defect Analysis
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./production-transfer.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon2.svg" alt="icon">
+                            Production Transfer
+                        </a>
+                    </li>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button heading-S collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <img class="icon" src="assets/img/sidebar-icon3.svg" alt="icon">
+                                    Master Data
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul class="DashboardSidebar-drop-ul">
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-brand.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Brand
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-category.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Category
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-family.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Family
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-type.html" class="DashboardSidebar-drop-a heading-S">
+                                                Type
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-product.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Product
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-lehr.html" class="DashboardSidebar-drop-a heading-S">
+                                                Lehr
+                                            </a>
+                                        </li>
+                                        <li class="DashboardSidebar-drop-li">
+                                            <a href="./master-data-defects.html"
+                                                class="DashboardSidebar-drop-a heading-S">
+                                                Defects
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <li class="DashboardSidebar-li">
+                        <a href="./reports.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon4.svg" alt="icon">
+                            Reports
+                        </a>
+                    </li>
+                    <li class="DashboardSidebar-li">
+                        <a href="./user-managment.html" class="DashboardSidebar-a heading-S">
+                            <img class="icon" src="assets/img/sidebar-icon5.svg" alt="icon">
+                            User Management
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="Dashboard-screen down-time-form-screen Dashboard-user-profile">
+                <h3 class="screen-heading heading-h3">
+                    User Profile
+                </h3>
+                <div class="DashboardForm-wrapper">
+                    <form class="DashboardForm-otr">
+                        <div class="DashboardForm-input-otr profile-info">
+                            <p class="heading-form heading-M">
+                                Profile Info
+                            </p>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="fname" class="input-label">First Name
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="text" name="fname">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="name" class="input-label">Last Name
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="text" name="name">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="" class="input-label">Role
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="text" name="text">
+                                </div>
+                            </div>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="email" class="input-label">Start Time
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="email" name="email">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="number" class="input-label">Contact Num
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="number" name="number">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="DashboardForm-input-otr password-setting">
+                            <p class="heading-form heading-M">
+                                Password Setting
+                            </p>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="password" class="input-label">Current Password
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="password" name="password">
+                                </div>
+                            </div>
+                            <div class="input-main">
+                                <div class="input-otr">
+                                    <label for="password" class="input-label">New Password
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="password" name="password">
+                                </div>
+                                <div class="input-otr">
+                                    <label for="password" class="input-label">Confirm Password
+                                        <span class="label-star">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input class="input date-input user-input" type="password" name="password">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="DashboardForm-action-otr">
+                            <input class="primary-btn-small save-btn" type="submit" name="submit" value="Save">
+                            <input class="border-btn-small save-btn" type="submit" name="submit" value="Cancel">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--==================================
+            Down Time End Here
+    ===================================-->
+
+
+
+    <script src="assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
